@@ -25,5 +25,48 @@ It will allow the users to skip manually updating the changed info and appearanc
 6. As a developer of the website I want deployments to be automated so that they can be deployed faster and more safely.
 7. As an admin, I want there to be a test environment, so I can test out changes I make to the website from the admin portal. 
 
+## Non-functional requirements
+### Engineering 
+* The project will still be written in NodeJS.
+* The database will continue to be MongoDB.
+* The backend code of the server will be transformed by Babel, to enable newer features to be used.
+* The project will use a linter.
+* The template rendering system will not interact directly with the database, rather it will use an API to fetch needed values.
+### Operations
+* The project will continue to use Docker for dev and live environments.
+* The hosting provider will continue to be University of Tartu's virtual servers.
+* The text of the website will be editable only by admins.
 
+## Project plan
+### Roles
+**Leader:** Sander Nemvalts
+
+**Developers:** Magnus Paal, Eduard Rudi, Rasmus Lellep, Sander Nemvalts
+
+**Technical contact within the project:** Jaagup Kümmel
+
+We are all going to manage the project & issues equally 
+
+### Communication means
+We communicate with our customers through Facebook Messenger. 
+
+### Work process
+
+* The customer is going to understand what we build and how we're building it via communication, and our open GitHub repo (the customer has enough technical skill).
+* We've already discussed the project, and we will present the requirements to them.
+* Internally, we will build the software as a flat organization. The tasks will be assigned to others depending on whether it's their area of expertise, consulting with the assignee beforehand. The tests won't be written at first (the code won't be used extensively enough for this), though it may change. The code will be verified by co-developers with pull request reviews, at least 1 review from another person is required before merging the change.
+* The project will be presented when we've completed at least one of the deliverables, and when we complete any more from them.
+* We will gather feedback from the technical customer via active communication.
+* Task will be done when it's merged to master.  
+
+### Scope
+* Create README highlighting the structure of the project, and guidelines how to build it.
+* Use ESLint to lint the backend code.
+* Use Babel to transpile the backend code.
+* Setup GitHub Actions to build the project in CI.
+* Setup CI to publish the project.
+* Setup model for storing the HTML for the content (id, name, html).
+* Setup admin portal UI for adding, editing the content.
+* Setup an additional CSS system. 
+* Setup test environment for being able to test changes.
 
