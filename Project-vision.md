@@ -6,7 +6,7 @@ The system will be built to enable administrators to change content on the MITS 
 
 The system is going to be used by administrators of MITS, who are looking to change content on the MITS website, without having to edit any templates and then having to create a pull request.
 
-**What type of system will it be? **
+**What type of system will it be?**
 
 It will be some additions to an already developed website server. 
 
