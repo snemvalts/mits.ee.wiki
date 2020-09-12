@@ -12,7 +12,3 @@ The system is going to be used by administrators of MITS, who are looking to cha
 
 It will be some additions to an already developed website server. 
 
-
-**What will the system allow its users to achieve?**
-
-It will allow the users 
