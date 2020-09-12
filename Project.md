@@ -48,7 +48,7 @@ It will allow the users to skip manually updating the changed info and appearanc
 We are all going to manage the project & issues equally 
 
 ### Communication means
-We communicate with our customers through Facebook Messenger. 
+We communicate with our customers through Facebook Messenger. We regularly discuss issues and questions that come up during our development.
 
 ### Work process
 
