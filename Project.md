@@ -23,7 +23,7 @@ It will allow the users to skip manually updating the changed info and appearanc
 
 ### Systems
 #### 6. As a developer of the website I want deployments to be automated so that they can be deployed faster and more safely.
-#### 7. As an admin, I want there to be a test environment, so I can test out changes I make to the website from the admin portal. 
+#### 7. As an admin, I want there to be a test environment, so that I can test out changes I make to the website from the admin portal. 
 
 ## Non-functional requirements
 ### Engineering 
