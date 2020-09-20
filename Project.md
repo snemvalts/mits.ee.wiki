@@ -29,9 +29,9 @@ It will allow the users to skip manually updating the changed info and appearanc
 ### Engineering
 * As an admin, I want the project to stay written in NodeJS, so that I don't need to rewrite the project.
 * As an admin, I want the database to continue to be MongoDB, so that I don't need to relearn the project structure.
-* As an admin, I want my edited content to appear on the site in 5 seconds, so that .
 * As a developer, I want the backend code of the server to be transformed by Babel, so that I can enable newer features in the future.
 * As a developer, I want the project to use a linter, so that the programming errors are found and fixed as quickly as possible.
+//* As an admin, I want my edited content to appear on the site in 5 seconds, so that .
 
 ### Operations
 * The project will continue to use Docker for dev and live environments.
