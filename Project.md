@@ -26,6 +26,10 @@ It will allow the users to skip manually updating the changed info and appearanc
 #### 7. As an admin, I want there to be a test environment, so that I can test out changes I make to the website from the admin portal. 
 
 ## Non-functional requirements
+* Only the admin members must be able to edit the website content.
+* After an admin has edited any content and confirmed the changes, the site is updated in 5 seconds.
+* The template rendering system must not interact directly with the database, rather it will use an API to fetch needed values.
+
 ### Engineering
 * The project will still be written in NodeJS.
 * The database will continue to be MongoDB.
@@ -36,9 +40,7 @@ It will allow the users to skip manually updating the changed info and appearanc
 * The project will continue to use Docker for dev and live environments.
 * The hosting provider will continue to be University of Tartu's virtual servers.
 
-* Only the admin members must be able to edit the website content.
-* After an admin has edited any content and confirmed the changes, the site is updated in 5 seconds.
-* The template rendering system must not interact directly with the database, rather it will use an API to fetch needed values.
+
 
 ## Project plan
 ### Roles
