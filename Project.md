@@ -26,20 +26,17 @@ It will allow the users to skip manually updating the changed info and appearanc
 #### 7. As an admin, I want there to be a test environment, so that I can test out changes I make to the website from the admin portal. 
 
 ## Non-functional requirements
-* Only the admin members must be able to edit the website content.
-* After an admin has edited any content and confirmed the changes, the site is updated in 5 seconds.
-* The template rendering system must not interact directly with the database, rather it will use an API to fetch needed values.
-
 ### Engineering
-* The project will still be written in NodeJS.
-* The database will continue to be MongoDB.
-* The backend code of the server will be transformed by Babel, to enable newer features to be used.
-* The project will use a linter.
+* As an admin, I want the project to stay written in NodeJS, so that I don't need to rewrite the project.
+* As an admin, I want the database to continue to be MongoDB, so that I don't need to relearn the project structure.
+* As an admin, I want my edited content to appear on the site in 5 seconds, so that .
+* As a developer, I want the backend code of the server to be transformed by Babel, so that I can enable newer features in the future.
+* As a developer, I want the project to use a linter, so that the programming errors are found and fixed as quickly as possible.
 
 ### Operations
 * The project will continue to use Docker for dev and live environments.
 * The hosting provider will continue to be University of Tartu's virtual servers.
-
+* The template rendering system must not interact directly with the database, rather it will use an API to fetch needed values.
 
 
 ## Project plan
