@@ -27,17 +27,17 @@ It will allow the users to skip manually updating the changed info and appearanc
 
 ## Non-functional requirements
 ### Engineering
-* As an admin, I want the project to stay written in NodeJS, so that I don't need to rewrite the project.
-* As an admin, I want the database to continue to be MongoDB, so that I don't need to relearn the project structure.
-* As an admin, I want my edited content to appear on the site 5 seconds after confirming changes at least 95% of the time, so that the website doesn't stay outdated.
-* As a developer, I want the backend code of the server to be transformed by Babel, so that I can enable newer features in the future.
-* As a developer, I want the project to use a linter, so that the programming errors are found and fixed as quickly as possible.
+#### 1. As an admin, I want the project to stay written in NodeJS, so that I don't need to rewrite the project.
+#### 2. As an admin, I want the database to continue to be MongoDB, so that I don't need to relearn the project structure.
+#### 3. As an admin, I want my edited content to appear on the site 5 seconds after confirming changes at least 95% of the time, so that the website doesn't stay outdated.
+#### 4. As a developer, I want the backend code of the server to be transformed by Babel, so that I can enable newer features in the future.
+#### 5. As a developer, I want the project to use a linter, so that the programming errors are found and fixed as quickly as possible.
 
 
 ### Operations
-* As an admin, I want the project to continue to use Docker for dev and live environments, so that it is easier to deploy on other machine.
-* As an admin, I want the hosting provider to continue to be University of Tartu's virtual servers, so that we do not have to find another provider.
-* As a developer, I want the template rendering system not to interact directly with the database, but to use an API to fetch needed values, so that the system is more modular.
+#### 6. As an admin, I want the project to continue to use Docker for dev and live environments, so that it is easier to deploy on other machine.
+#### 7. As an admin, I want the hosting provider to continue to be University of Tartu's virtual servers, so that we do not have to find another provider.
+#### 8. As a developer, I want the template rendering system not to interact directly with the database, but to use an API to fetch needed values, so that the system is more modular.
 
 
 ## Project plan
