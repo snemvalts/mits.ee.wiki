@@ -14,7 +14,7 @@ It will allow the users to skip manually updating the changed info and appearanc
 
 ## Functional requirements
 
-[Detailed requirements](https://docs.google.com/document/d/1ZvTcbUpeJ5jdANBSIxkgGVnI5hapevXj90xp8szn_uw)
+[Detailed requirements](https://docs.google.com/document/d/1ZvTcbUpeJ5jdANBSIxkgGVnI5hapevXj90xp8szn_uw) Pages 1-7
 
 ### Editing the webpage
 #### 1. As an admin, I want to be able to change the contents of the text on the MITS website, so that I can update the constantly changing info.
@@ -29,7 +29,7 @@ It will allow the users to skip manually updating the changed info and appearanc
 
 ## Non-functional requirements
 
-[Detailed requirements](https://docs.google.com/document/d/1ZvTcbUpeJ5jdANBSIxkgGVnI5hapevXj90xp8szn_uw)
+[Detailed requirements](https://docs.google.com/document/d/1ZvTcbUpeJ5jdANBSIxkgGVnI5hapevXj90xp8szn_uw) Pages 8-13
 
 ### Engineering
 #### 1. As an admin, I want the project to stay written in NodeJS, so that I don't need to rewrite the project.
