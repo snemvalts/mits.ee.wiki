@@ -9,3 +9,10 @@ This is a project to implement an administrative view for the MITS webpage. The 
 * Magnus Paal
 * Eduard Rudi
 
+## Iterations
+
+### 1st iteration
+
+### 2nd iteration
+
+
