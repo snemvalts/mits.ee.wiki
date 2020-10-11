@@ -42,5 +42,3 @@ It will allow the users to skip manually updating the changed info and appearanc
 #### 6. As an admin, I want the project to continue to use Docker for dev and live environments, so that it is easier to deploy on other machine.
 #### 7. As an admin, I want the hosting provider to continue to be University of Tartu's virtual servers, so that we do not have to find another provider.
 #### 8. As a developer, I want the template rendering system not to interact directly with the database, but to use an API to fetch needed values, so that the system is more modular.
-
-## Mockups
