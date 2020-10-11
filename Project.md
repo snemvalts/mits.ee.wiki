@@ -14,8 +14,6 @@ It will allow the users to skip manually updating the changed info and appearanc
 
 ## Functional requirements
 
-[Detailed requirements](https://github.com/snemvalts/mits.ee/wiki/Detailed-requirements#functional-requirements)
-
 ### Editing the webpage
 #### 1. As an admin, I want to be able to change the contents of the text on the MITS website, so that I can update the constantly changing info.
 #### 2. As an admin, I want to be able to customize HTML for some pieces of text/content, so that I can change the information on the website when the underlying info changes.	 
@@ -27,9 +25,9 @@ It will allow the users to skip manually updating the changed info and appearanc
 #### 6. As a developer of the website I want deployments to be automated, so that they can be deployed faster and more safely.
 #### 7. As an admin, I want there to be a test environment, so that I can test out changes I make to the website from the admin portal. 
 
-## Non-functional requirements
+[Detailed requirements](https://github.com/snemvalts/mits.ee/wiki/Detailed-requirements#functional-requirements)
 
-[Detailed requirements](https://github.com/snemvalts/mits.ee/wiki/Detailed-requirements#non-functional-requirements)
+## Non-functional requirements
 
 ### Engineering
 #### 1. As an admin, I want the project to stay written in NodeJS, so that I don't need to rewrite the project.
@@ -42,3 +40,5 @@ It will allow the users to skip manually updating the changed info and appearanc
 #### 6. As an admin, I want the project to continue to use Docker for dev and live environments, so that it is easier to deploy on other machine.
 #### 7. As an admin, I want the hosting provider to continue to be University of Tartu's virtual servers, so that we do not have to find another provider.
 #### 8. As a developer, I want the template rendering system not to interact directly with the database, but to use an API to fetch needed values, so that the system is more modular.
+
+[Detailed requirements](https://github.com/snemvalts/mits.ee/wiki/Detailed-requirements#non-functional-requirements)
