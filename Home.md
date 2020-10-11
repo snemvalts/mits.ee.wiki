@@ -13,7 +13,7 @@ The MITS webpage content needs to be changed every 6 months. Changing the conten
 ### [1st iteration](https://github.com/snemvalts/mits.ee/releases/tag/v1.1)
 
 ### 2nd iteration
-####Release notes: 
+#### Release notes: 
 * Website text can now be edited from admin's control management system.
 * Website HTML can now be edited from the admin's control management system.
 * The project is now running continuous integration.
