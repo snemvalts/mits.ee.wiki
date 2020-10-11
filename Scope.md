@@ -1,4 +1,4 @@
-### Scope
+## Scope
 * Create README highlighting the structure of the project, and guidelines how to build it.
 * Use ESLint to lint the backend code.
 * Use Babel to transpile the backend code.
