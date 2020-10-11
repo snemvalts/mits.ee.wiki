@@ -29,7 +29,7 @@ It will allow the users to skip manually updating the changed info and appearanc
 
 ## Non-functional requirements
 
-[Detailed requirements](https://docs.google.com/document/d/1ZvTcbUpeJ5jdANBSIxkgGVnI5hapevXj90xp8szn_uw) Pages 8-13
+[Detailed requirements](https://github.com/snemvalts/mits.ee/wiki/Detailed-requirements#non-functional-requirements)
 
 ### Engineering
 #### 1. As an admin, I want the project to stay written in NodeJS, so that I don't need to rewrite the project.
