@@ -1,3 +1,14 @@
+### Scope
+* Create README highlighting the structure of the project, and guidelines how to build it.
+* Use ESLint to lint the backend code.
+* Use Babel to transpile the backend code.
+* Setup GitHub Actions to build the project in CI.
+* Setup CI to publish the project.
+* Setup model for storing the HTML for the content (id, name, html).
+* Setup admin portal UI for adding, editing the content.
+* Setup an additional CSS system. 
+* Setup test environment for being able to test changes.
+
 ## Iteration 3 goals
 1. The whole websites text can be edited (8 hours)
 2. The websites HTML sections can be edited (5 hours)
