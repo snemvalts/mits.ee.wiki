@@ -18,3 +18,5 @@
 [Detailed requirements](https://github.com/snemvalts/mits.ee/wiki/Detailed-requirements)
 
 [Mockups](https://github.com/snemvalts/mits.ee/wiki/Mockups)
+
+[Meetings](https://github.com/snemvalts/mits.ee/wiki/Meetings)
