@@ -1,4 +1,4 @@
-# Functional requirements
+## Functional requirements
 
 ## Use case #1
 
@@ -234,7 +234,7 @@ Admin
 1. Actor does not have access to admin account.
 2. The new content is displayed on the online website.
 
-# Non-functional requirements
+## Non-functional requirements
 
 ## Use case #8
 
