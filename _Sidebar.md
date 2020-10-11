@@ -5,7 +5,7 @@
 * Functional requirements
 * Non-functional requirements
 
-[Project plan](https://github.com/snemvalts/mits.ee/wiki/Project-plan)
+[Project plan](https://github.com/snemvalts/mits.ee/wiki/Plan)
 * Roles
 * Communication means
 * Work process
