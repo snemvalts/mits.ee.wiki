@@ -14,7 +14,7 @@ The MITS webpage content needs to be changed every 6 months. Changing the conten
 
 ### 2nd iteration
 #### Release notes: 
-* Website pages' HTML can now be edited from the admin's control management system.
+* Website pages' HTML sections can now be edited from the admin's control management system.
 * The project is now running continuous integration.
 
 ### 3rd iteration
