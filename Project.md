@@ -38,6 +38,9 @@ It will allow the users to skip manually updating the changed info and appearanc
 #### 4. As a developer, I want the backend code of the server to be transformed by Babel, so that I can enable newer features in the future.
 #### 5. As a developer, I want the project to use a linter, so that the programming errors are found and fixed as quickly as possible.
 
+## Mockups
+
+
 
 ### Operations
 #### 6. As an admin, I want the project to continue to use Docker for dev and live environments, so that it is easier to deploy on other machine.
