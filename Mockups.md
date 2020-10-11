@@ -1,4 +1,6 @@
 ## CMS
-![CMS](https://i.imgur.com/Zm98LsD.jpeg)
+![CMS](https://i.imgur.com/QP7wRv0.jpg)
 
-![CMS](https://i.imgur.com/YVMTKs9.jpg)
+
+## Events
+![Events](https://i.imgur.com/7Q6jabm.jpg)
