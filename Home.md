@@ -14,7 +14,7 @@ The MITS webpage content needs to be changed every 6 months. Changing the conten
 
 ### [2nd iteration](https://github.com/snemvalts/mits.ee/releases/tag/v2.1)
 #### Release notes: 
-* Website pages' HTML sections can now be edited from the admin's control management system.
+* Website pages' HTML sections can now be edited from the admin's control management system. (Functional requirements #1 and #2)
 * The project is now running continuous integration.
 
 ### 3rd iteration
