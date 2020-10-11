@@ -14,7 +14,7 @@ It will allow the users to skip manually updating the changed info and appearanc
 
 ## Functional requirements
 
-[Detailed requirements](https://docs.google.com/document/d/1ZvTcbUpeJ5jdANBSIxkgGVnI5hapevXj90xp8szn_uw) Pages 1-7
+[Detailed requirements](https://github.com/snemvalts/mits.ee/wiki/Detailed-requirements#functional-requirements)
 
 ### Editing the webpage
 #### 1. As an admin, I want to be able to change the contents of the text on the MITS website, so that I can update the constantly changing info.
