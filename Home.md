@@ -1,6 +1,6 @@
 ## Content management feature for MITS webpage
 
-The MITS webpage content needs to be changed every 6 months. Changing the content by had can be cumbersome. This project is trying to fix that problem by implementing an administrative view for the MITS webpage. Read more [here](https://github.com/snemvalts/mits.ee/wiki/Project).
+The MITS webpage content needs to be changed every 6 months. Changing the content by hand can be cumbersome. This project is trying to fix that problem by implementing an administrative view for the MITS webpage. Read more [here](https://github.com/snemvalts/mits.ee/wiki/Project).
 ### Team
 
 * Sander Nemvalts - Team Lead
