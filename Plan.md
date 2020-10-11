@@ -20,14 +20,3 @@ We communicate with our customers through Facebook Messenger. We regularly discu
 * The project will be presented when we've completed at least one of the deliverables, and when we complete any more from them.
 * We will gather feedback from the technical customer via active communication.
 * Task will be done when it's merged to master.  
-
-### Scope
-* Create README highlighting the structure of the project, and guidelines how to build it.
-* Use ESLint to lint the backend code.
-* Use Babel to transpile the backend code.
-* Setup GitHub Actions to build the project in CI.
-* Setup CI to publish the project.
-* Setup model for storing the HTML for the content (id, name, html).
-* Setup admin portal UI for adding, editing the content.
-* Setup an additional CSS system. 
-* Setup test environment for being able to test changes.
