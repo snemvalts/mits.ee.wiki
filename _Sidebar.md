@@ -5,12 +5,12 @@
 * Functional requirements
 * Non-functional requirements
 
-[Project plan](https://github.com/snemvalts/mits.ee/wiki/Plan)
+[Plan](https://github.com/snemvalts/mits.ee/wiki/Plan)
 * Roles
 * Communication means
 * Work process
 
-[Project plan](https://github.com/snemvalts/mits.ee/wiki/Scope)
+[Scope](https://github.com/snemvalts/mits.ee/wiki/Scope)
 * Iteration 3 goals
 * Iteration 4 goals
 
