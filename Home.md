@@ -4,9 +4,9 @@ The MITS webpage content needs to be changed every 6 months. Changing the conten
 ### Team
 
 * Sander Nemvalts - Team Lead
-* Rasmus Lellep - Developer
+* Rasmus Lellep - UI/Developer
 * Magnus Paal - Developer
-* Eduard Rudi - Developer
+* Eduard Rudi - Tester/Developer
 
 ## Iterations
 
