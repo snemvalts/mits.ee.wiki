@@ -5,7 +5,7 @@
 
 **Developers:** Magnus Paal, Eduard Rudi, Rasmus Lellep, Sander Nemvalts
 
-**Tester: ** Eduard Rudi
+**Tester:** Eduard Rudi
 
 **UI:** Rasmus Lellep
 
