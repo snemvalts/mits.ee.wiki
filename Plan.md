@@ -5,6 +5,10 @@
 
 **Developers:** Magnus Paal, Eduard Rudi, Rasmus Lellep, Sander Nemvalts
 
+**Tester: ** Eduard Rudi
+
+**UI:** Rasmus Lellep
+
 **Technical contact within the project:** Jaagup Kümmel
 
 We are all going to manage the project & issues equally 
