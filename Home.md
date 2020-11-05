@@ -24,7 +24,15 @@ The MITS webpage content needs to be changed every 6 months. Changing the conten
 * The project is now running continuous integration.
 
 ### 3rd iteration
+[Release]()
+
 [Milestone issues](https://github.com/snemvalts/mits.ee/milestone/2)
+#### Release notes: 
+* CMS functionality now works on all pages.
+* Each sections HTML can now be edited independently of other sections.
+*
+*
+
 
 ### 4th iteration
 [Milestone issues](https://github.com/snemvalts/mits.ee/milestone/1)
