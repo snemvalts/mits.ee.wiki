@@ -14,6 +14,7 @@
 2. The websites HTML sections can be edited (5 hours)
 4. The sponsors and partners can be edited (5 hours)
 5. Setup a CSS editing system (12 hours)
+6. Automated tests have been added to CI pipeline (20 hours)
 
 [Issues](https://github.com/snemvalts/mits.ee/milestone/2)
 
