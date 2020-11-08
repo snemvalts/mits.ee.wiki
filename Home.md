@@ -29,7 +29,7 @@ Release
 [Milestone issues](https://github.com/snemvalts/mits.ee/milestone/2)
 #### Release notes: 
 * CMS functionality now works on all pages.
-* Each sections HTML can now be edited independently of other sections.
+* Each sections CSS style can now be edited independently of other sections.
 * CMS page has better styling and HTML and CSS text editors.
 * Automatic tests have been added to the CI pipeline.
 
