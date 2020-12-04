@@ -38,4 +38,5 @@ The MITS webpage content needs to be changed every 6 months. Changing the conten
 [Milestone issues](https://github.com/snemvalts/mits.ee/milestone/1)
 * Testing the edited HTML and CSS in a test environment is now possible.
 * Users can now upload pictures.
-*
+* There is now an event page.
+* Can add events to the event page from the admin panel.
