@@ -20,3 +20,5 @@
 [Mockups](https://github.com/snemvalts/mits.ee/wiki/Mockups)
 
 [Meetings](https://github.com/snemvalts/mits.ee/wiki/Meetings)
+
+[Peer review (critique and response)](https://github.com/snemvalts/mits.ee/wiki/Peer-review-(critique-and-response))
