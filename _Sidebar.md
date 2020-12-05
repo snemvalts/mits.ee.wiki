@@ -22,3 +22,5 @@
 [Meetings](https://github.com/snemvalts/mits.ee/wiki/Meetings)
 
 [Peer review (critique and response)](https://github.com/snemvalts/mits.ee/wiki/Peer-review-(critique-and-response))
+
+[Peer review (our critique)](https://github.com/snemvalts/mits.ee/wiki/Peer-review-(our-critique))
