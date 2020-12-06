@@ -35,6 +35,8 @@ The MITS webpage content needs to be changed every 6 months. Changing the conten
 
 
 ### 4th iteration
+[Release](https://github.com/snemvalts/mits.ee/releases/tag/4.1)
+
 [Milestone issues](https://github.com/snemvalts/mits.ee/milestone/1)
 
 [Acceptance tests](https://github.com/snemvalts/mits.ee/wiki/Internal-acceptance-tests)
