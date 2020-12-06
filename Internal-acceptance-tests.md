@@ -8,7 +8,7 @@ No bugs encountered.
 
 ## Use case #3
 ### Changing the staff pictures and names:
-* Adding an image for a new member requires extra steps (in cms page upload the image to /media/liikmed), otherwise no bugs encountered.
+* Adding an image for a new member requires extra steps (in cms page upload the image to /media/liikmed).
 
 ## Use case #4
 ### Editing sponsors from the sponsor list:
