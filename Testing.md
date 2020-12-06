@@ -1,3 +1,4 @@
+# Internal acceptance tests
 ## Use case #1 
 ### Adding a paragraph of text to a certain section of the page:
 No bugs encountered.
@@ -26,3 +27,7 @@ No bugs encountered.
 ## Use case #10
 ### Changed content appears on website within 5 seconds:
 The page was updated within 5 seconds.
+
+# Non-functional requirements verification
+* Performance - doesn't apply to our product, since we don't have access to the server, where the final product will be deployed.
+* Usability - The program will be used by few people and we didn't find this testing important. When we presented the final product to our client, they said that everything was clear and everything they wanted.
