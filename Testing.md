@@ -29,5 +29,5 @@ No bugs encountered.
 The page was updated within 5 seconds.
 
 # Non-functional requirements verification
-* Performance - doesn't apply to our product, since we don't have access to the server, where the final product will be deployed.
-* Usability - The program will be used by few people and we didn't find this testing important. When we presented the final product to our client they said that everything was clear and everything as they had imagined.
+* Performance - doesn't apply to our product since we don't have access to the server where the final product will be deployed.
+* Usability - The program will be used by few people and we didn't find this testing important. When we presented the final product to our client they said that everything was clear and as they had imagined it.
