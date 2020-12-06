@@ -4,7 +4,7 @@
 [Project](https://github.com/snemvalts/mits.ee/wiki/Project)
 * Project vision
 * Functional requirements
-* Non-functional requirements
+* Non-functional requirements verification
 
 [Plan](https://github.com/snemvalts/mits.ee/wiki/Plan)
 * Roles
