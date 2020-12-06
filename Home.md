@@ -36,6 +36,7 @@ The MITS webpage content needs to be changed every 6 months. Changing the conten
 
 ### 4th iteration
 [Milestone issues](https://github.com/snemvalts/mits.ee/milestone/1)
+
 [Acceptance testing](https://github.com/snemvalts/mits.ee/wiki/Internal-acceptance-tests)
 #### Release notes:
 * Testing the edited HTML and CSS in a test environment is now possible.
