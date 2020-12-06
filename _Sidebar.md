@@ -15,6 +15,10 @@
 * Iteration 3 goals
 * Iteration 4 goals
 
+[Testing]
+* Internal acceptance tests
+* Non-functional requirement testing
+
 [Detailed requirements](https://github.com/snemvalts/mits.ee/wiki/Detailed-requirements)
 
 [Mockups](https://github.com/snemvalts/mits.ee/wiki/Mockups)
