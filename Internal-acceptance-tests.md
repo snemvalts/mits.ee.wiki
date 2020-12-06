@@ -1,9 +1,9 @@
 ## Use case #1 
-Adding a paragraph of text to a certain section of the page:
+### Adding a paragraph of text to a certain section of the page:
 no bugs encountered.
 
 ## Use case #2
-Adding or changing a section of a website’s HTML code:
+### Adding or changing a section of a website’s HTML code:
 no bugs encountered.
 
 Use case #3 (Changing the staff pictures and names): adding an image for a new member requires extra steps (in cms page upload the image to /media/liikmed), otherwise no bugs encountered.
