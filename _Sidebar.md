@@ -28,3 +28,5 @@
 [Peer review (critique and response)](https://github.com/snemvalts/mits.ee/wiki/Peer-review-(critique-and-response))
 
 [Peer review (our critique)](https://github.com/snemvalts/mits.ee/wiki/Peer-review-(our-critique))
+
+[Project Summary](https://github.com/snemvalts/mits.ee/wiki/Project-Summary)
